@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif">
+<title id="t">Projecte Intermodular · Grupo Madrid</title>
+<desc id="d">Banner del proyecto: siete estrellas unidas por líneas, como la Osa Mayor de la bandera de Madrid y como los nodos de una red.</desc>
+
+<defs>
+  <linearGradient id="bgbanner" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E0B10"/><stop offset="0.55" stop-color="#1A0D14"/><stop offset="1" stop-color="#4A0614"/>
+  </linearGradient>
+  <radialGradient id="aurbanner" cx="0.8" cy="0.5" r="0.6">
+    <stop offset="0" stop-color="#D0163A" stop-opacity="0.55"/><stop offset="0.5" stop-color="#8E0D26" stop-opacity="0.18"/><stop offset="1" stop-color="#8E0D26" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aur2banner" cx="0.05" cy="1.1" r="0.5">
+    <stop offset="0" stop-color="#D0163A" stop-opacity="0.28"/><stop offset="1" stop-color="#D0163A" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dotsbanner" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity="0.09"/></pattern>
+  <linearGradient id="fadebanner" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="mbanner"><rect width="1280" height="360" fill="url(#fadebanner)"/></mask>
+  <linearGradient id="accbanner" x1="0" x2="1"><stop offset="0" stop-color="#D0163A"/><stop offset="1" stop-color="#FF6F8C"/></linearGradient>
+  <linearGradient id="edgebanner" x1="0" x2="1"><stop offset="0" stop-color="#D0163A" stop-opacity="0"/><stop offset="0.5" stop-color="#FF6F8C"/><stop offset="1" stop-color="#D0163A" stop-opacity="0"/></linearGradient>
+  <filter id="glowbanner" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softbanner" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clipbanner"><rect width="1280" height="360" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clipbanner)">
+  <rect width="1280" height="360" fill="url(#bgbanner)"/>
+  <rect width="1280" height="360" fill="url(#dotsbanner)" mask="url(#mbanner)"/>
+  <rect width="1280" height="360" fill="url(#aurbanner)"/>
+  <rect width="1280" height="360" fill="url(#aur2banner)"/>
+  <rect y="357" width="1280" height="3" fill="url(#edgebanner)"/>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="359" rx="21.5" fill="none" stroke="#fff" stroke-opacity="0.08"/>
+<g id="netbanner">
+<g fill="none" stroke="#fff" stroke-opacity="0.06" stroke-width="1.2"><circle cx="1032.8" cy="157.9" r="102"/><circle cx="1032.8" cy="157.9" r="162"/><circle cx="1032.8" cy="157.9" r="230"/></g>
+<g stroke="#fff" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round">
+<line x1="875.5" y1="145.8" x2="929.0" y2="121.6"/>
+<line x1="929.0" y1="121.6" x2="982.4" y2="136.7"/>
+<line x1="982.4" y1="136.7" x2="1032.8" y2="157.9"/>
+<line x1="1032.8" y1="157.9" x2="1051.6" y2="227.5"/>
+<line x1="1051.6" y1="227.5" x2="1164.8" y2="230.6"/>
+<line x1="1164.8" y1="230.6" x2="1190.0" y2="167.0"/>
+<line x1="1190.0" y1="167.0" x2="1032.8" y2="157.9"/>
+</g>
+<circle r="2.7" fill="#fff" filter="url(#glowbanner)" opacity="0"><animateMotion path="M875.5 145.8 L929.0 121.6 L982.4 136.7 L1032.8 157.9 L1051.6 227.5 L1164.8 230.6 L1190.0 167.0 L1032.8 157.9" dur="6.4s" begin="0s" repeatCount="indefinite" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.92;1" dur="6.4s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="2.7" fill="#FF6F8C" filter="url(#glowbanner)" opacity="0"><animateMotion path="M875.5 145.8 L929.0 121.6 L982.4 136.7 L1032.8 157.9 L1051.6 227.5 L1164.8 230.6 L1190.0 167.0 L1032.8 157.9" dur="6.4s" begin="3.2s" repeatCount="indefinite" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.92;1" dur="6.4s" begin="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="875.5" cy="145.8" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="2.60s" begin="0.00s" repeatCount="indefinite"/></circle>
+<polygon points="875.5,136.5 877.8,142.6 884.4,142.9 879.2,147.0 881.0,153.4 875.5,149.8 870.0,153.4 871.8,147.0 866.6,142.9 873.2,142.6" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="929.0" cy="121.6" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="2.97s" begin="0.41s" repeatCount="indefinite"/></circle>
+<polygon points="929.0,112.2 931.3,118.4 937.9,118.7 932.7,122.8 934.5,129.2 929.0,125.5 923.5,129.2 925.2,122.8 920.1,118.7 926.7,118.4" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="982.4" cy="136.7" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="3.34s" begin="0.82s" repeatCount="indefinite"/></circle>
+<polygon points="982.4,127.4 984.7,133.6 991.3,133.8 986.2,137.9 987.9,144.3 982.4,140.7 976.9,144.3 978.7,137.9 973.5,133.8 980.1,133.6" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="1032.8" cy="157.9" r="23.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="3.71s" begin="1.23s" repeatCount="indefinite"/></circle>
+<polygon points="1032.8,146.8 1035.5,154.1 1043.3,154.5 1037.2,159.3 1039.2,166.8 1032.8,162.5 1026.3,166.8 1028.3,159.3 1022.2,154.5 1030.0,154.1" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="1051.6" cy="227.5" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.08s" begin="1.64s" repeatCount="indefinite"/></circle>
+<polygon points="1051.6,218.2 1053.9,224.3 1060.5,224.6 1055.4,228.7 1057.1,235.1 1051.6,231.4 1046.1,235.1 1047.9,228.7 1042.7,224.6 1049.3,224.3" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="1164.8" cy="230.6" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.45s" begin="2.05s" repeatCount="indefinite"/></circle>
+<polygon points="1164.8,221.2 1167.1,227.4 1173.7,227.7 1168.6,231.8 1170.3,238.1 1164.8,234.5 1159.3,238.1 1161.1,231.8 1155.9,227.7 1162.5,227.4" fill="#fff" filter="url(#softbanner)"/>
+<circle cx="1190.0" cy="167.0" r="19.6" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.82s" begin="2.46s" repeatCount="indefinite"/></circle>
+<polygon points="1190.0,157.6 1192.3,163.8 1198.9,164.1 1193.7,168.2 1195.5,174.6 1190.0,170.9 1184.5,174.6 1186.3,168.2 1181.1,164.1 1187.7,163.8" fill="#fff" filter="url(#softbanner)"/>
+</g>
+<g transform="translate(72 83.60000000000002)"><rect width="220" height="32" rx="16.0" fill="#fff" fill-opacity="0.06" stroke="#FF6F8C" stroke-opacity="0.45"/><circle cx="17" cy="16.0" r="4" fill="#FF6F8C"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="30" y="21.4" font-size="15" font-weight="600" fill="#F8D3DB" letter-spacing="0.4">2º ASIX, grupo Madrid</text></g>
+<text x="70" y="202" font-size="60" font-weight="800" fill="#fff" letter-spacing="-1.5">Projecte Intermodular</text>
+<text x="72" y="246" font-size="22" fill="#F8D3DB" fill-opacity="0.92">Infraestructura de red y virtualización de la sede de Madrid</text>
+<rect x="72" y="270" width="84" height="4" rx="2" fill="url(#accbanner)"/>
+<polygon points="72.0,309.8 73.5,313.9 77.9,314.1 74.5,316.8 75.6,321.0 72.0,318.6 68.4,321.0 69.5,316.8 66.1,314.1 70.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/><polygon points="94.0,309.8 95.5,313.9 99.9,314.1 96.5,316.8 97.6,321.0 94.0,318.6 90.4,321.0 91.5,316.8 88.1,314.1 92.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/><polygon points="116.0,309.8 117.5,313.9 121.9,314.1 118.5,316.8 119.6,321.0 116.0,318.6 112.4,321.0 113.5,316.8 110.1,314.1 114.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/><polygon points="138.0,309.8 139.5,313.9 143.9,314.1 140.5,316.8 141.6,321.0 138.0,318.6 134.4,321.0 135.5,316.8 132.1,314.1 136.5,313.9" fill="#FF6F8C" fill-opacity="0.9"/><polygon points="160.0,309.8 161.5,313.9 165.9,314.1 162.5,316.8 163.6,321.0 160.0,318.6 156.4,321.0 157.5,316.8 154.1,314.1 158.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/><polygon points="182.0,309.8 183.5,313.9 187.9,314.1 184.5,316.8 185.6,321.0 182.0,318.6 178.4,321.0 179.5,316.8 176.1,314.1 180.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/><polygon points="204.0,309.8 205.5,313.9 209.9,314.1 206.5,316.8 207.6,321.0 204.0,318.6 200.4,321.0 201.5,316.8 198.1,314.1 202.5,313.9" fill="#FF6F8C" fill-opacity="0.55"/>
+</svg>

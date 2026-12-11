@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="t d" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif">
+<title id="t">Bitácora personal · Ismael Cerveró</title>
+<desc id="d">Banner del proyecto: siete estrellas unidas por líneas, como la Osa Mayor de la bandera de Madrid y como los nodos de una red.</desc>
+
+<defs>
+  <linearGradient id="bgbannerbitacoraIsmaelCervero" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0E0B10"/><stop offset="0.55" stop-color="#1A0D14"/><stop offset="1" stop-color="#4A0614"/>
+  </linearGradient>
+  <radialGradient id="aurbannerbitacoraIsmaelCervero" cx="0.8" cy="0.5" r="0.6">
+    <stop offset="0" stop-color="#D0163A" stop-opacity="0.55"/><stop offset="0.5" stop-color="#8E0D26" stop-opacity="0.18"/><stop offset="1" stop-color="#8E0D26" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aur2bannerbitacoraIsmaelCervero" cx="0.05" cy="1.1" r="0.5">
+    <stop offset="0" stop-color="#D0163A" stop-opacity="0.28"/><stop offset="1" stop-color="#D0163A" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dotsbannerbitacoraIsmaelCervero" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity="0.09"/></pattern>
+  <linearGradient id="fadebannerbitacoraIsmaelCervero" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.5"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="mbannerbitacoraIsmaelCervero"><rect width="1280" height="280" fill="url(#fadebannerbitacoraIsmaelCervero)"/></mask>
+  <linearGradient id="accbannerbitacoraIsmaelCervero" x1="0" x2="1"><stop offset="0" stop-color="#D0163A"/><stop offset="1" stop-color="#FF6F8C"/></linearGradient>
+  <linearGradient id="edgebannerbitacoraIsmaelCervero" x1="0" x2="1"><stop offset="0" stop-color="#D0163A" stop-opacity="0"/><stop offset="0.5" stop-color="#FF6F8C"/><stop offset="1" stop-color="#D0163A" stop-opacity="0"/></linearGradient>
+  <filter id="glowbannerbitacoraIsmaelCervero" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softbannerbitacoraIsmaelCervero" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clipbannerbitacoraIsmaelCervero"><rect width="1280" height="280" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clipbannerbitacoraIsmaelCervero)">
+  <rect width="1280" height="280" fill="url(#bgbannerbitacoraIsmaelCervero)"/>
+  <rect width="1280" height="280" fill="url(#dotsbannerbitacoraIsmaelCervero)" mask="url(#mbannerbitacoraIsmaelCervero)"/>
+  <rect width="1280" height="280" fill="url(#aurbannerbitacoraIsmaelCervero)"/>
+  <rect width="1280" height="280" fill="url(#aur2bannerbitacoraIsmaelCervero)"/>
+  <rect y="277" width="1280" height="3" fill="url(#edgebannerbitacoraIsmaelCervero)"/>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="279" rx="21.5" fill="none" stroke="#fff" stroke-opacity="0.08"/>
+<g id="netbannerbitacoraIsmaelCervero">
+<g fill="none" stroke="#fff" stroke-opacity="0.06" stroke-width="1.2"><circle cx="1067.9" cy="121.9" r="79"/><circle cx="1067.9" cy="121.9" r="125"/><circle cx="1067.9" cy="121.9" r="178"/></g>
+<g stroke="#fff" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round">
+<line x1="945.8" y1="112.6" x2="987.3" y2="93.8"/>
+<line x1="987.3" y1="93.8" x2="1028.8" y2="105.5"/>
+<line x1="1028.8" y1="105.5" x2="1067.9" y2="121.9"/>
+<line x1="1067.9" y1="121.9" x2="1082.6" y2="176.0"/>
+<line x1="1082.6" y1="176.0" x2="1170.5" y2="178.4"/>
+<line x1="1170.5" y1="178.4" x2="1190.0" y2="129.0"/>
+<line x1="1190.0" y1="129.0" x2="1067.9" y2="121.9"/>
+</g>
+<circle r="2.2" fill="#fff" filter="url(#glowbannerbitacoraIsmaelCervero)" opacity="0"><animateMotion path="M945.8 112.6 L987.3 93.8 L1028.8 105.5 L1067.9 121.9 L1082.6 176.0 L1170.5 178.4 L1190.0 129.0 L1067.9 121.9" dur="6.4s" begin="0s" repeatCount="indefinite" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.92;1" dur="6.4s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="2.2" fill="#FF6F8C" filter="url(#glowbannerbitacoraIsmaelCervero)" opacity="0"><animateMotion path="M945.8 112.6 L987.3 93.8 L1028.8 105.5 L1067.9 121.9 L1082.6 176.0 L1170.5 178.4 L1190.0 129.0 L1067.9 121.9" dur="6.4s" begin="3.2s" repeatCount="indefinite" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.92;1" dur="6.4s" begin="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="945.8" cy="112.6" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="2.60s" begin="0.00s" repeatCount="indefinite"/></circle>
+<polygon points="945.8,105.3 947.6,110.1 952.7,110.3 948.7,113.5 950.1,118.4 945.8,115.6 941.5,118.4 942.9,113.5 938.9,110.3 944.0,110.1" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="987.3" cy="93.8" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="2.97s" begin="0.41s" repeatCount="indefinite"/></circle>
+<polygon points="987.3,86.5 989.1,91.3 994.2,91.5 990.2,94.7 991.6,99.6 987.3,96.8 983.0,99.6 984.4,94.7 980.4,91.5 985.5,91.3" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="1028.8" cy="105.5" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="3.34s" begin="0.82s" repeatCount="indefinite"/></circle>
+<polygon points="1028.8,98.2 1030.6,103.0 1035.7,103.3 1031.7,106.5 1033.1,111.4 1028.8,108.6 1024.6,111.4 1025.9,106.5 1021.9,103.3 1027.0,103.0" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="1067.9" cy="121.9" r="18.0" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="3.71s" begin="1.23s" repeatCount="indefinite"/></circle>
+<polygon points="1067.9,113.4 1070.0,119.0 1076.1,119.3 1071.3,123.1 1072.9,128.9 1067.9,125.5 1062.9,128.9 1064.5,123.1 1059.7,119.3 1065.8,119.0" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="1082.6" cy="176.0" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.08s" begin="1.64s" repeatCount="indefinite"/></circle>
+<polygon points="1082.6,168.7 1084.3,173.5 1089.5,173.8 1085.5,176.9 1086.8,181.9 1082.6,179.0 1078.3,181.9 1079.7,176.9 1075.6,173.8 1080.8,173.5" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="1170.5" cy="178.4" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.45s" begin="2.05s" repeatCount="indefinite"/></circle>
+<polygon points="1170.5,171.1 1172.3,175.9 1177.4,176.1 1173.4,179.3 1174.7,184.2 1170.5,181.4 1166.2,184.2 1167.6,179.3 1163.6,176.1 1168.7,175.9" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+<circle cx="1190.0" cy="129.0" r="15.2" fill="#FF6F8C" fill-opacity="0.16"><animate attributeName="fill-opacity" values="0.16;0.34;0.16" dur="4.82s" begin="2.46s" repeatCount="indefinite"/></circle>
+<polygon points="1190.0,121.7 1191.8,126.5 1196.9,126.8 1192.9,129.9 1194.3,134.9 1190.0,132.1 1185.7,134.9 1187.1,129.9 1183.1,126.8 1188.2,126.5" fill="#fff" filter="url(#softbannerbitacoraIsmaelCervero)"/>
+</g>
+<g transform="translate(72 42.0)"><rect width="187" height="32" rx="16.0" fill="#fff" fill-opacity="0.06" stroke="#FF6F8C" stroke-opacity="0.45"/><circle cx="17" cy="16.0" r="4" fill="#FF6F8C"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle><text x="30" y="21.4" font-size="15" font-weight="600" fill="#F8D3DB" letter-spacing="0.4">Bitácora personal</text></g>
+<text x="70" y="154" font-size="54" font-weight="800" fill="#fff" letter-spacing="-1.5">Ismael Cerveró</text>
+<text x="72" y="196" font-size="20" fill="#F8D3DB" fill-opacity="0.92">Secretario</text>
+<rect x="72" y="220" width="84" height="4" rx="2" fill="url(#accbannerbitacoraIsmaelCervero)"/>
+
+</svg>

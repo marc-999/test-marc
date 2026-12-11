@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="presentation">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A0614"/><stop offset="0.55" stop-color="#8E0D26"/><stop offset="1" stop-color="#D0163A"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D0163A" stop-opacity="0.25"/><stop offset="1" stop-color="#FF6F8C" stop-opacity="0.35"/></linearGradient>
+<filter id="softf" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glowf"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<path d="M0 46 C 240 6, 430 96, 660 52 S 1060 4, 1280 40 V150 H0 Z" fill="url(#g2)"/>
+<path d="M0 66 C 220 26, 440 112, 650 70 S 1050 30, 1280 62 V150 H0 Z" fill="url(#g)"/>
+<path d="M0 84 C 230 46, 430 126, 650 88 S 1040 52, 1280 82" fill="none" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+<g transform="translate(560 96)"><g id="netf">
+<g fill="none" stroke="#fff" stroke-opacity="0.06" stroke-width="1.2"><circle cx="55.5" cy="12.8" r="36"/><circle cx="55.5" cy="12.8" r="57"/><circle cx="55.5" cy="12.8" r="81"/></g>
+<g stroke="#fff" stroke-opacity="0.28" stroke-width="1.6" stroke-linecap="round">
+<line x1="0.0" y1="8.5" x2="18.9" y2="0.0"/>
+<line x1="18.9" y1="0.0" x2="37.7" y2="5.3"/>
+<line x1="37.7" y1="5.3" x2="55.5" y2="12.8"/>
+<line x1="55.5" y1="12.8" x2="62.2" y2="37.4"/>
+<line x1="62.2" y1="37.4" x2="102.1" y2="38.5"/>
+<line x1="102.1" y1="38.5" x2="111.0" y2="16.0"/>
+<line x1="111.0" y1="16.0" x2="55.5" y2="12.8"/>
+</g>
+<circle cx="0.0" cy="8.5" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="0.0,5.2 0.8,7.4 3.1,7.5 1.3,9.0 1.9,11.2 0.0,9.9 -1.9,11.2 -1.3,9.0 -3.1,7.5 -0.8,7.4" fill="#fff" filter="url(#softf)"/>
+<circle cx="18.9" cy="0.0" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="18.9,-3.3 19.7,-1.1 22.0,-1.0 20.2,0.4 20.8,2.7 18.9,1.4 16.9,2.7 17.6,0.4 15.7,-1.0 18.1,-1.1" fill="#fff" filter="url(#softf)"/>
+<circle cx="37.7" cy="5.3" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="37.7,2.0 38.6,4.2 40.9,4.3 39.1,5.8 39.7,8.0 37.7,6.7 35.8,8.0 36.4,5.8 34.6,4.3 36.9,4.2" fill="#fff" filter="url(#softf)"/>
+<circle cx="55.5" cy="12.8" r="8.2" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="55.5,8.9 56.5,11.5 59.2,11.6 57.1,13.3 57.8,16.0 55.5,14.4 53.2,16.0 53.9,13.3 51.8,11.6 54.5,11.5" fill="#fff" filter="url(#softf)"/>
+<circle cx="62.2" cy="37.4" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="62.2,34.1 63.0,36.3 65.3,36.4 63.5,37.8 64.1,40.0 62.2,38.8 60.2,40.0 60.8,37.8 59.0,36.4 61.3,36.3" fill="#fff" filter="url(#softf)"/>
+<circle cx="102.1" cy="38.5" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="102.1,35.2 102.9,37.3 105.3,37.4 103.4,38.9 104.1,41.1 102.1,39.8 100.2,41.1 100.8,38.9 99.0,37.4 101.3,37.3" fill="#fff" filter="url(#softf)"/>
+<circle cx="111.0" cy="16.0" r="6.9" fill="#FF6F8C" fill-opacity="0.16"/>
+<polygon points="111.0,12.7 111.8,14.9 114.1,15.0 112.3,16.4 112.9,18.7 111.0,17.4 109.1,18.7 109.7,16.4 107.9,15.0 110.2,14.9" fill="#fff" filter="url(#softf)"/>
+</g></g>
+</svg>
